@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T14:39:18.718Z",
+  "actualizado": "2026-12-02T12:54:43.663Z",
   "noticias": [
     {
       "titulo": "Desde el norte Jaime Araya se suma a presión contra ministra de Ciencia Ximena Lincolao tras su acuerdo con OpenAI",
@@ -20,6 +20,18 @@
       "fecha": "2026-11-20T20:21:00.000Z"
     },
     {
+      "titulo": "Minciencias acelera investigación e innovación en 100 días de gobierno",
+      "fuente": "consultorsalud",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9jdjlCZkZGSnVyQmpXT1NpNU1EUG1tLUdIWHJnemxvUFVQXzNZZ0lLMUVvRWNzQWJXUjVKblRyREdBNkU3QlIzMkhVV2Ywd053WDBMeUktcGhQV0otRm1XaEdUaVQzXzFoMG9sRDB1dw?oc=5",
+      "fecha": "2026-11-18T08:00:00.000Z"
+    },
+    {
+      "titulo": "MinCiencias propone una agenda de investigación para el envejecimiento: \"los años que ganamos deben ser bienestar\"",
+      "fuente": "Ecos del Combeima",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbmw0ekJ3b2hPOTRlbURFY1Rhc2doWHBMXy14SGZaZFNRTk5qajBoMDBVSF9IZDJvLTJ2RzRBakkxcWp3cHlaZWVMZ0tNVi12VlY2cWxvUktwVjZ4cG9YZTZrdG12eHF6WlduRXBJY2RhZE05ZGJlc2JTUW5TcExKVjVISFVmUGZHcE9lbVRjZE9Sb1J6UEtfLW9ONWhvT0lZWXZhRVBwZ3ZBTnpER3lFcDh2QTNsQVdPSFcxaDhhRW8?oc=5",
+      "fecha": "2026-11-14T08:00:00.000Z"
+    },
+    {
       "titulo": "¡Engaño al país! MinCiencias desvinculó a un contratista que ingresó con títulos falsos",
       "fuente": "Minuto30",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQem5Kd3N0U2pGZlVoU0Y5aFc5UU9MM0d5RU5iMzl3d2Ntd00zN2hNSnRONVlHREV3bDdKd3UyLTlzVlpzSXI3N1RYMXk3R0JXUEVxcXNyREcyOS1VQ3FHRlRpaFJVeWlUY2JYdENqLXBMeU81NWh2T1ZDMHB1T2hjVENzWllxeE5XV3pNVkQ4a29SaXBTMzhMb1hCWEUwd3E4b3djTm1WeUU1YU1GNUxZVkt6eTMxSmM4NnBj?oc=5",
@@ -36,6 +48,12 @@
       "fuente": "El Espectador",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORGRULUZER04zbVJINHBwSnNlaXI3RkFSRldxYlJzR0dRc3FBU0ZYRzJnT3QyYldxUDhabk1MS3lUYXpQN01qRVQxbnJYcEhDZ0JtYWsxbWRMLWt5eFRDRjhPS3FEMlI3SFhQaTVXSjhlLTZ4WnRoZUp0aGtGdS05T3V4QWdTeXZoc0tPMkNYb2x4aFA0dDhuNGxaWkRta3VLdmRUNkhlWWV1QVhObFZZOGNTWDN1MVl2MVcycjRuVDc2V1hDam15MUxDdGYzUdIBzgFBVV95cUxORGRULUZER04zbVJINHBwSnNlaXI3RkFSRldxYlJzR0dRc3FBU0ZYRzJnT3QyYldxUDhabk1MS3lUYXpQN01qRVQxbnJYcEhDZ0JtYWsxbWRMLWt5eFRDRjhPS3FEMlI3SFhQaTVXSjhlLTZ4WnRoZUp0aGtGdS05T3V4QWdTeXZoc0tPMkNYb2x4aFA0dDhuNGxaWkRta3VLdmRUNkhlWWV1QVhObFZZOGNTWDN1MVl2MVcycjRuVDc2V1hDam15MUxDdGYzUQ?oc=5",
       "fecha": "2026-11-10T00:32:24.000Z"
+    },
+    {
+      "titulo": "Desvinculan a una persona en el Ministerio de Ciencias por presentar títulos falsos",
+      "fuente": "El Espectador",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNmp5ekJRTUh3ZXFoWGhVMmRjNVM3cm5iUlNxcklwTkpEMlVLVzdpM25YUWlVMHBCdlM1cnV3bkloN3ZSOHdwM1NwbWVpcXMwTGdYdUdtWlRZT1VubEZjQkVVUGxCWjdWVU90aE1odDQ2ZWhsU05ORFVyVFZNd24xdVlvUmhOaHREamxrMFlsZUxXVVRDd2tfdWU3Mm9Oc0V0V3BHTEFNSldaWlBTY2lDY0t3OUw5bGdvaXfSAc4BQVVfeXFMTkRkVC1GREdOM21SSDRwcEpzZWlyN0ZBUkZXcWJSc0dHUXNxQVNGWEcyZ090MmJXcVA4Wm5NTEt5VGF6UDdNakVUMW5yWHBIQ2dCbWFrMW1kTC1reXhUQ0Y4T0txRDJSN0hYUGk1V0o4ZS02eFp0aGVKdGhrRnUtOU91eEFnU3l2aHNLTzJDWG9seGhQNHQ4bjRsWlpEbWt1S3ZkVDZIZVlldUFYTmxWWThjU1gzdTFZdjFXMnI0blQ3NldYQ2pteTFMQ3RmM1E?oc=5",
+      "fecha": "2026-11-09T08:00:00.000Z"
     },
     {
       "titulo": "MinCiencias reporta presuntas irregularidades por cerca de $9 mil 800 millones en recursos",
